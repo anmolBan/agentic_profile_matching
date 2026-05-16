@@ -1,0 +1,48 @@
+Rakesh Chatterjee
+Site Reliability Engineer
+Kolkata, India
+rakesh.chatterjee.sre@gmail.com | +91-9871102345 | github.com/rakeshchatterjee
+
+SUMMARY
+Site Reliability Engineer with over 6 years of experience ensuring reliability, scalability, and performance of distributed production systems. Skilled in building monitoring platforms, incident response systems, and highly automated deployment pipelines. Experienced with containerized infrastructure, Kubernetes orchestration, and large-scale cloud deployments. Strong understanding of Linux internals, networking, and system observability. Known for improving uptime and reducing operational toil through automation and infrastructure improvements.
+
+SKILLS
+Linux Systems, Networking
+Docker, Kubernetes
+Python, Bash
+Prometheus, Grafana
+AWS, GCP
+CI/CD, Infrastructure Automation
+
+EXPERIENCE
+
+Site Reliability Engineer
+OrbitScale Systems
+2021 – Present
+
+• Managed production infrastructure serving millions of API requests daily  
+• Built automated deployment pipelines reducing release downtime  
+• Implemented advanced monitoring dashboards using Prometheus and Grafana  
+• Reduced incident response time through automated alerting systems  
+• Optimized Kubernetes cluster scaling improving resource efficiency
+
+DevOps Engineer
+TechLayer Solutions
+2019 – 2021
+
+• Maintained production CI/CD pipelines  
+• Built automated infrastructure provisioning scripts  
+• Implemented logging pipelines using ELK stack
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Jadavpur University
+2015 – 2019
+
+PROJECTS
+
+Infrastructure Monitoring Platform
+
+• Built real-time monitoring dashboards  
+• Implemented distributed logging infrastructure

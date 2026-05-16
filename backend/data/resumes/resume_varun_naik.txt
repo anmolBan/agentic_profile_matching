@@ -1,0 +1,46 @@
+Varun Naik
+Game Developer
+Goa, India
+varun.naik.games@gmail.com | +91-9819876543 | github.com/varunnaik
+
+SUMMARY
+Game developer with 5 years of experience building interactive game systems and graphics applications. Skilled in Unity, C#, and real-time game physics systems. Experienced in designing gameplay mechanics and optimizing game performance.
+
+SKILLS
+C#, Unity
+Game Physics
+3D Graphics
+Shader Programming
+Game Design
+Performance Optimization
+
+EXPERIENCE
+
+Game Developer
+PixelArc Studios
+2021 – Present
+
+• Developed gameplay mechanics for multiplayer mobile games  
+• Implemented real-time physics and collision systems  
+• Optimized game performance across devices  
+• Designed interactive user interfaces for game systems
+
+Junior Game Developer
+PlayForge Interactive
+2019 – 2021
+
+• Developed mobile game prototypes  
+• Implemented animation systems and player controls
+
+EDUCATION
+
+Bachelor of Science in Game Development
+Manipal University
+2015 – 2019
+
+PROJECTS
+
+3D Adventure Game
+
+• Developed open-world game prototype using Unity  
+• Implemented advanced character control systems

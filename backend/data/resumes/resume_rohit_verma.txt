@@ -1,0 +1,49 @@
+Rohit Verma
+DevOps Engineer
+Hyderabad, India
+rohit.verma.dev@gmail.com | +91-9912345678 | github.com/rohitverma
+
+SUMMARY
+DevOps engineer with 7 years of experience designing highly reliable infrastructure and automated deployment pipelines for cloud-native applications. Skilled in container orchestration, infrastructure-as-code, monitoring, and CI/CD automation. Experienced in managing production environments handling high traffic workloads and ensuring system availability. Strong background in Linux systems, cloud architecture, and performance optimization. Adept at collaborating with engineering teams to improve deployment workflows and system reliability.
+
+SKILLS
+AWS, GCP
+Docker, Kubernetes
+Terraform, Ansible
+Linux, Bash, Python
+Prometheus, Grafana
+CI/CD, GitHub Actions, Jenkins
+
+EXPERIENCE
+
+Senior DevOps Engineer
+SkyGrid Cloud Services
+2021 – Present
+
+• Designed Kubernetes clusters supporting microservices architecture for multiple production environments  
+• Implemented infrastructure as code using Terraform improving deployment consistency  
+• Built automated CI/CD pipelines reducing deployment time from hours to minutes  
+• Implemented monitoring and alerting systems using Prometheus and Grafana  
+• Reduced infrastructure costs by optimizing cloud resource usage
+
+DevOps Engineer
+NetBridge Technologies
+2018 – 2021
+
+• Managed containerized workloads using Docker and Kubernetes  
+• Automated server provisioning using Ansible scripts  
+• Implemented centralized logging using ELK stack  
+• Worked with developers to improve system observability
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Jawaharlal Nehru Technological University
+2014 – 2018
+
+PROJECTS
+
+Cloud Deployment Automation Platform
+
+• Built reusable Terraform modules for AWS infrastructure  
+• Automated Kubernetes cluster provisioning and monitoring setup

@@ -1,0 +1,47 @@
+Anjali Gupta
+Cybersecurity Engineer
+Gurgaon, India
+anjali.gupta.sec@gmail.com | +91-9911223344 | github.com/anjaligupta
+
+SUMMARY
+Cybersecurity engineer with over 6 years of experience protecting enterprise infrastructure and applications from security threats. Skilled in vulnerability assessment, penetration testing, and secure architecture design. Experienced in implementing security monitoring systems and conducting risk assessments. Strong knowledge of network security, encryption technologies, and cloud security best practices.
+
+SKILLS
+Network Security
+Penetration Testing
+SIEM Systems
+Python, Bash
+Cloud Security
+Risk Assessment
+
+EXPERIENCE
+
+Security Engineer
+SecureShield Technologies
+2022 – Present
+
+• Conducted security audits across enterprise systems  
+• Implemented threat detection systems improving response times  
+• Performed penetration testing on web applications  
+• Designed security frameworks for cloud infrastructure
+
+Cybersecurity Analyst
+CyberDefense Labs
+2019 – 2022
+
+• Monitored network traffic for suspicious activity  
+• Investigated security incidents and vulnerabilities  
+• Implemented automated security scanning pipelines
+
+EDUCATION
+
+Bachelor of Technology in Information Security
+National Institute of Technology, Jaipur
+2015 – 2019
+
+PROJECTS
+
+Security Monitoring Platform
+
+• Built centralized security monitoring dashboard  
+• Implemented automated threat detection alerts

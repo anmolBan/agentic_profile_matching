@@ -1,0 +1,49 @@
+resume_sonal_malhotra.txt
+
+Sonal Malhotra
+NLP Engineer
+Delhi, India
+sonal.malhotra.nlp@gmail.com | +91-9876123450 | github.com/sonalnlp
+
+SUMMARY
+Natural Language Processing engineer with 5 years of experience building AI-driven language systems. Experienced with transformer models, text classification, and conversational AI pipelines. Skilled in training, fine-tuning, and deploying NLP models for real-world applications.
+
+SKILLS
+Python
+PyTorch, Transformers
+NLP Pipelines
+Text Processing
+Machine Learning
+Deep Learning
+
+EXPERIENCE
+
+NLP Engineer
+LanguageAI Labs
+2021 – Present
+
+• Built text classification systems for customer support automation  
+• Fine-tuned transformer models for multilingual datasets  
+• Developed NLP APIs serving production applications  
+• Implemented scalable model deployment pipelines
+
+Machine Learning Engineer
+AIText Systems
+2019 – 2021
+
+• Built chatbot systems for enterprise clients  
+• Implemented sentiment analysis pipelines  
+• Optimized model inference performance
+
+EDUCATION
+
+Master of Technology in Artificial Intelligence
+IIIT Hyderabad
+2017 – 2019
+
+PROJECTS
+
+Conversational AI Assistant
+
+• Built conversational NLP engine for automated customer support  
+• Implemented dialogue management and intent classification

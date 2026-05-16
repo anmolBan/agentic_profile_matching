@@ -1,0 +1,48 @@
+Kavita Singh
+Cloud Infrastructure Engineer
+Noida, India
+kavita.singh.cloud@gmail.com | +91-9654321870 | github.com/kavitas
+
+SUMMARY
+Cloud infrastructure engineer with 6 years of experience designing scalable cloud architectures and managing distributed production environments. Experienced with AWS services, infrastructure-as-code, and container orchestration systems. Strong understanding of networking, system security, and cloud cost optimization. Known for building resilient cloud platforms that support high availability and scalability for enterprise applications.
+
+SKILLS
+AWS, Azure
+Terraform, CloudFormation
+Docker, Kubernetes
+Linux, Bash
+Networking, Security
+CI/CD Automation
+
+EXPERIENCE
+
+Cloud Engineer
+NimbusCloud Systems
+2022 – Present
+
+• Designed cloud infrastructure supporting microservices-based platforms  
+• Automated infrastructure deployment using Terraform modules  
+• Implemented monitoring systems using Prometheus and CloudWatch  
+• Optimized cloud resource usage reducing infrastructure cost by 30%  
+• Improved system availability through auto-scaling architecture
+
+DevOps Engineer
+DataCloud Technologies
+2019 – 2022
+
+• Managed Kubernetes clusters across multiple environments  
+• Implemented CI/CD pipelines using Jenkins and GitHub Actions  
+• Automated system configuration using infrastructure-as-code tools
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Amity University
+2015 – 2019
+
+PROJECTS
+
+Cloud Monitoring Platform
+
+• Built automated monitoring dashboards for distributed systems  
+• Implemented alerting systems for production infrastructure

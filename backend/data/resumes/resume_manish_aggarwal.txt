@@ -1,0 +1,47 @@
+Manish Aggarwal
+Blockchain Software Engineer
+Chandigarh, India
+manish.aggarwal.chain@gmail.com | +91-9780123456 | github.com/manishchain
+
+SUMMARY
+Blockchain engineer with 5 years of experience developing decentralized applications and smart contract systems. Skilled in Ethereum ecosystem tools, Solidity programming, and distributed ledger technologies. Experienced in building secure smart contracts and integrating blockchain systems with traditional web applications. Passionate about decentralized technologies and building scalable Web3 platforms.
+
+SKILLS
+Solidity
+Ethereum, Web3.js
+Smart Contracts
+Node.js
+IPFS
+Blockchain Architecture
+
+EXPERIENCE
+
+Blockchain Engineer
+ChainLabs Technologies
+2021 – Present
+
+• Developed smart contracts for decentralized finance platforms  
+• Implemented secure token transfer protocols  
+• Built backend services integrating blockchain APIs  
+• Conducted smart contract audits ensuring code security
+
+Software Developer
+CryptoStack Solutions
+2019 – 2021
+
+• Developed Web3 integrations for decentralized applications  
+• Built blockchain analytics dashboards  
+• Worked on NFT marketplace backend systems
+
+EDUCATION
+
+Bachelor of Engineering in Computer Science
+Punjab Engineering College
+2015 – 2019
+
+PROJECTS
+
+NFT Marketplace Platform
+
+• Built decentralized NFT trading platform using Ethereum  
+• Implemented smart contracts for asset ownership verification

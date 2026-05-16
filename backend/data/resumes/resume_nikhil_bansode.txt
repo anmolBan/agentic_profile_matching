@@ -1,0 +1,47 @@
+Nikhil Bansode
+Big Data Engineer
+Pune, India
+nikhil.bansode.data@gmail.com | +91-9923456781 | github.com/nikhilbansode
+
+SUMMARY
+Big data engineer with over 6 years of experience designing distributed data processing pipelines. Skilled in Hadoop ecosystem tools including Spark, Hive, and Kafka. Experienced in building scalable batch and streaming data systems that power enterprise analytics platforms.
+
+SKILLS
+Apache Spark
+Hadoop Ecosystem
+Kafka, Airflow
+Python, Scala
+Data Warehousing
+SQL
+
+EXPERIENCE
+
+Senior Data Engineer
+DataGrid Analytics
+2022 – Present
+
+• Built distributed data pipelines processing terabytes of data daily  
+• Developed Spark-based ETL pipelines improving processing efficiency  
+• Implemented streaming data pipelines using Kafka  
+• Designed scalable data warehouse architecture
+
+Data Engineer
+NextGen Data Systems
+2019 – 2022
+
+• Built ETL pipelines for large-scale enterprise datasets  
+• Implemented batch data processing frameworks  
+• Worked closely with analytics teams
+
+EDUCATION
+
+Bachelor of Engineering in Computer Engineering
+Pune University
+2015 – 2019
+
+PROJECTS
+
+Streaming Analytics Pipeline
+
+• Built real-time analytics pipeline processing event data  
+• Implemented Spark streaming and Kafka ingestion systems

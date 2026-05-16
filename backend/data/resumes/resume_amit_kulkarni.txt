@@ -1,0 +1,48 @@
+Amit Kulkarni
+Backend Software Engineer
+Mumbai, India
+amit.kulkarni.dev@gmail.com | +91-9867543210 | github.com/amitkulkarni
+
+SUMMARY
+Backend software engineer with over 5 years of experience building robust APIs and distributed backend systems for high-traffic applications. Strong background in Java, Spring Boot, and database design. Experienced in designing scalable microservices architectures and integrating enterprise-grade systems. Skilled in performance optimization, system monitoring, and writing reliable production code. Known for building efficient backend architectures that support large-scale web applications.
+
+SKILLS
+Java, Spring Boot
+REST APIs
+PostgreSQL, MySQL
+Docker, Kubernetes
+AWS
+Microservices Architecture
+
+EXPERIENCE
+
+Backend Engineer
+TechWave Systems
+2021 – Present
+
+• Developed backend microservices using Spring Boot handling 100k+ requests daily  
+• Designed database schemas improving transactional performance  
+• Implemented caching using Redis reducing database load  
+• Built secure authentication and authorization services  
+• Improved application reliability through automated testing pipelines
+
+Software Developer
+CodeMatrix Labs
+2019 – 2021
+
+• Developed REST APIs for e-commerce platform  
+• Integrated payment gateway systems and third-party APIs  
+• Improved system performance through query optimization
+
+EDUCATION
+
+Bachelor of Engineering in Computer Engineering
+University of Mumbai
+2015 – 2019
+
+PROJECTS
+
+E-Commerce Backend Platform
+
+• Built scalable backend architecture for online shopping platform  
+• Implemented order processing and inventory management services

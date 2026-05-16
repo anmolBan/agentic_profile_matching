@@ -1,0 +1,51 @@
+Neha Kapoor
+Full Stack Software Engineer
+Delhi, India
+neha.kapoor.dev@gmail.com | +91-9821345670 | github.com/nehakapoor
+
+SUMMARY
+Full stack software engineer with 5 years of experience building scalable web platforms and modern SaaS products. Strong expertise in JavaScript ecosystems including React, Node.js, and TypeScript along with backend API design and database optimization. Experienced in developing responsive web applications, integrating third-party APIs, and deploying applications using containerized infrastructure. Known for writing clean, maintainable code and collaborating effectively with cross-functional teams including product managers, designers, and DevOps engineers. Passionate about improving user experience through performance optimization and thoughtful architecture decisions.
+
+SKILLS
+JavaScript, TypeScript, React, Next.js
+Node.js, Express
+PostgreSQL, MongoDB
+Docker, AWS (EC2, S3)
+Git, CI/CD
+REST APIs, System Design
+
+EXPERIENCE
+
+Full Stack Engineer
+BrightLoop Software
+2021 – Present
+
+• Developed scalable frontend applications using React and Next.js supporting 60k+ monthly users  
+• Designed REST APIs in Node.js improving backend performance and scalability  
+• Implemented secure authentication flows using JWT and OAuth integrations  
+• Optimized frontend bundle size improving page load speed by 35%  
+• Built reusable UI component libraries used across multiple company projects  
+• Worked closely with product managers to translate product requirements into engineering tasks
+
+Software Engineer
+DigitalSphere Solutions
+2019 – 2021
+
+• Developed internal dashboards for analytics and reporting  
+• Integrated third-party payment APIs including Stripe and Razorpay  
+• Built backend microservices using Express and PostgreSQL  
+• Improved application reliability through automated testing and CI pipelines
+
+EDUCATION
+
+Bachelor of Engineering in Information Technology
+Delhi Technological University
+2015 – 2019
+
+PROJECTS
+
+TaskFlow Productivity Platform
+
+• Built a collaborative task management web application  
+• Implemented real-time updates using WebSockets  
+• Designed scalable database schema supporting thousands of tasks

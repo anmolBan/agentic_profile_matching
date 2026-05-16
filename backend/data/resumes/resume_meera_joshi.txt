@@ -1,0 +1,47 @@
+Meera Joshi
+Data Scientist
+Bangalore, India
+meera.joshi.ds@gmail.com | +91-9898765432 | github.com/meerajoshi
+
+SUMMARY
+Data scientist with 5 years of experience applying machine learning and statistical analysis to large-scale datasets. Skilled in predictive modeling, feature engineering, and building production-grade machine learning systems. Experienced in Python-based data science ecosystems and working with business stakeholders to transform raw data into actionable insights.
+
+SKILLS
+Python, R
+Pandas, NumPy
+Scikit-learn, TensorFlow
+SQL, Data Visualization
+Machine Learning
+Statistical Modeling
+
+EXPERIENCE
+
+Data Scientist
+QuantAnalytics Labs
+2021 – Present
+
+• Built predictive models improving customer retention by 18%  
+• Developed machine learning pipelines for automated analytics  
+• Created dashboards visualizing complex data insights  
+• Collaborated with product teams to integrate predictive models
+
+Data Analyst
+InsightWorks Solutions
+2019 – 2021
+
+• Analyzed large datasets for operational insights  
+• Built reporting dashboards for executive decision-making  
+• Developed statistical models for forecasting
+
+EDUCATION
+
+Master of Science in Data Science
+Indian Statistical Institute
+2017 – 2019
+
+PROJECTS
+
+Customer Churn Prediction Model
+
+• Built ML pipeline predicting user churn with high accuracy  
+• Implemented automated model retraining workflows

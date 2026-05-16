@@ -1,0 +1,45 @@
+Kriti Saxena
+QA Automation Engineer
+Noida, India
+kriti.saxena.qa@gmail.com | +91-9900123456 | github.com/kritisaxena
+
+SUMMARY
+QA automation engineer with 5 years of experience building automated testing systems for large-scale web applications. Skilled in test automation frameworks, API testing, and continuous integration testing pipelines.
+
+SKILLS
+Selenium
+Python, Java
+Test Automation
+API Testing
+CI/CD
+Test Frameworks
+
+EXPERIENCE
+
+QA Automation Engineer
+TestEdge Technologies
+2021 – Present
+
+• Developed automated testing pipelines for web applications  
+• Built Selenium-based automation frameworks  
+• Implemented API testing systems improving test coverage  
+• Integrated automated tests with CI/CD pipelines
+
+QA Engineer
+QualityLabs Solutions
+2019 – 2021
+
+• Conducted functional and regression testing  
+• Built automated test scripts for web platforms
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Galgotias University
+2015 – 2019
+
+PROJECTS
+
+Automated Testing Framework
+
+• Built reusable automation framework for UI and API testing

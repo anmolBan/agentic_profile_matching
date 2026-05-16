@@ -1,0 +1,48 @@
+Priya Nair
+Machine Learning Engineer
+Kochi, India
+priya.nair.ml@gmail.com | +91-9845673210 | github.com/priyanair
+
+SUMMARY
+Machine learning engineer with 5 years of experience developing production-ready ML models and data-driven applications. Skilled in building scalable machine learning pipelines, feature engineering, model training, and deployment. Experienced with deep learning frameworks and cloud-based ML infrastructure. Strong understanding of statistics, model evaluation, and real-time inference systems. Passionate about building AI-driven solutions that improve user experiences and enable data-informed decision making.
+
+SKILLS
+Python, TensorFlow, PyTorch
+Scikit-learn, Pandas
+ML Pipelines, Feature Engineering
+Docker, Kubernetes
+AWS SageMaker
+Model Deployment
+
+EXPERIENCE
+
+Machine Learning Engineer
+AIWorks Technologies
+2021 – Present
+
+• Developed recommendation system improving product engagement by 25%  
+• Built scalable ML training pipelines using Python and Airflow  
+• Deployed models using Docker and Kubernetes infrastructure  
+• Optimized feature engineering pipelines reducing training time  
+• Collaborated with product teams to integrate ML models into applications
+
+Data Scientist
+DeepVision Analytics
+2019 – 2021
+
+• Built predictive models for customer churn prediction  
+• Implemented NLP pipelines for sentiment analysis  
+• Designed dashboards to visualize model outputs
+
+EDUCATION
+
+Bachelor of Technology in Artificial Intelligence
+Amrita Vishwa Vidyapeetham
+2015 – 2019
+
+PROJECTS
+
+Product Recommendation System
+
+• Built collaborative filtering recommendation engine  
+• Implemented model serving API using FastAPI

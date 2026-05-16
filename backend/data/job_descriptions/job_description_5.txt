@@ -1,0 +1,34 @@
+Data Engineer
+DataForge Analytics
+Gurgaon, India
+jobs@dataforgeanalytics.com | www.dataforgeanalytics.com
+
+JOB SUMMARY
+DataForge Analytics is hiring a Data Engineer to build scalable data infrastructure supporting our analytics and machine learning teams. The candidate will be responsible for designing ETL pipelines, maintaining data warehouses, and ensuring reliable data processing systems. This role requires expertise in distributed data processing tools and strong SQL skills.
+
+RESPONSIBILITIES
+
+• Design and implement scalable ETL pipelines for data ingestion  
+• Develop batch and streaming data processing systems  
+• Maintain data warehouse architectures for analytics workloads  
+• Ensure data quality and integrity through validation processes  
+• Work closely with data scientists and analysts to support data workflows  
+• Optimize database queries and improve processing performance  
+• Monitor pipeline reliability and resolve data processing issues
+
+REQUIRED SKILLS
+
+Python or Scala
+SQL
+Apache Spark
+Kafka
+Airflow
+Data Warehousing
+Cloud Platforms (AWS or GCP)
+
+QUALIFICATIONS
+
+Bachelor’s or Master’s degree in Computer Science or Data Engineering
+3+ years of experience in data engineering
+Experience building scalable data pipelines and processing systems
+Strong understanding of database systems and distributed computing

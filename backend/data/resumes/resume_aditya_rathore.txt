@@ -1,0 +1,47 @@
+Aditya Rathore
+Platform Engineer
+Jaipur, India
+aditya.rathore.platform@gmail.com | +91-9812345670 | github.com/adityarathore
+
+SUMMARY
+Platform engineer specializing in building internal developer platforms and scalable backend infrastructure. Experienced in designing developer tooling, deployment automation systems, and microservices architecture. Strong background in cloud platforms, container orchestration, and system scalability.
+
+SKILLS
+Go, Python
+Docker, Kubernetes
+Terraform
+AWS, GCP
+Microservices Architecture
+CI/CD Systems
+
+EXPERIENCE
+
+Platform Engineer
+StackForge Technologies
+2022 – Present
+
+• Built internal developer platform enabling faster service deployments  
+• Designed reusable infrastructure modules using Terraform  
+• Developed internal tooling improving developer productivity  
+• Implemented service mesh architecture for microservices
+
+Backend Engineer
+CodeFlow Systems
+2019 – 2022
+
+• Built scalable backend APIs using Go  
+• Designed internal tooling for automated deployments  
+• Optimized cloud resource utilization
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Malaviya National Institute of Technology
+2015 – 2019
+
+PROJECTS
+
+Developer Platform Toolkit
+
+• Built internal deployment platform for engineering teams  
+• Implemented automated service provisioning

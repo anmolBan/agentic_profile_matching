@@ -1,0 +1,34 @@
+Machine Learning Engineer
+InsightAI Technologies
+Hyderabad, India
+jobs@insightai.com | www.insightai.com/careers
+
+JOB SUMMARY
+InsightAI Technologies is looking for a Machine Learning Engineer to develop and deploy machine learning models that power our intelligent analytics platform. The role involves working with large datasets, building training pipelines, optimizing machine learning models, and deploying them into production environments. Candidates should have strong experience in machine learning frameworks and a deep understanding of data processing and model evaluation.
+
+RESPONSIBILITIES
+
+• Develop machine learning models for predictive analytics and recommendation systems  
+• Build feature engineering pipelines for structured and unstructured data  
+• Train and evaluate machine learning models using Python-based frameworks  
+• Deploy models as scalable APIs using modern backend frameworks  
+• Work with data engineers to process and prepare large datasets  
+• Monitor model performance and retrain models when required  
+• Conduct experiments to improve model accuracy and efficiency
+
+REQUIRED SKILLS
+
+Python
+TensorFlow or PyTorch
+Scikit-learn
+Data Processing (Pandas, NumPy)
+Model Deployment
+Docker
+Machine Learning Algorithms
+
+QUALIFICATIONS
+
+Bachelor’s or Master’s degree in Computer Science, AI, or Data Science
+3+ years of experience in machine learning development
+Strong knowledge of statistics and machine learning fundamentals
+Experience working with large datasets and data pipelines

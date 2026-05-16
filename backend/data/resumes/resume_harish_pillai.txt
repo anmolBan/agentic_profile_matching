@@ -1,0 +1,45 @@
+Harish Pillai
+Embedded Systems Engineer
+Trivandrum, India
+harish.pillai.embed@gmail.com | +91-9895012345 | github.com/harishpillai
+
+SUMMARY
+Embedded systems engineer with 6 years of experience developing firmware and embedded software for hardware systems. Skilled in C/C++, microcontroller programming, and hardware debugging. Experienced in designing low-level software for IoT devices and embedded platforms.
+
+SKILLS
+C, C++
+Embedded Linux
+Microcontrollers
+IoT Systems
+Hardware Debugging
+RTOS
+
+EXPERIENCE
+
+Embedded Engineer
+MicroCore Technologies
+2022 – Present
+
+• Developed firmware for IoT-based monitoring devices  
+• Optimized memory usage and power efficiency  
+• Designed embedded communication protocols
+
+Embedded Developer
+CircuitLabs Systems
+2019 – 2022
+
+• Developed microcontroller-based device software  
+• Implemented sensor data processing pipelines
+
+EDUCATION
+
+Bachelor of Technology in Electronics and Communication
+National Institute of Technology Calicut
+2015 – 2019
+
+PROJECTS
+
+IoT Sensor Monitoring System
+
+• Built embedded firmware for sensor data collection  
+• Implemented wireless communication protocols

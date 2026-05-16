@@ -1,0 +1,35 @@
+Senior Backend Software Engineer
+TechNova Systems
+Bangalore, India
+careers@technova.com | www.technova.com/careers
+
+JOB SUMMARY
+TechNova Systems is seeking a highly skilled Senior Backend Software Engineer to join our engineering team responsible for building scalable and reliable backend infrastructure for our SaaS analytics platform. The ideal candidate will have strong experience in distributed systems, API development, and cloud-native architectures. You will work closely with product managers, frontend engineers, and DevOps teams to design systems capable of handling high-volume production workloads. This role requires strong problem-solving skills, deep knowledge of backend technologies, and the ability to design robust system architectures.
+
+RESPONSIBILITIES
+
+• Design and develop scalable backend services using Python, Go, or Java  
+• Build RESTful APIs supporting large-scale web applications  
+• Design database schemas and optimize queries for high performance  
+• Implement caching strategies using Redis or similar technologies  
+• Collaborate with DevOps teams to deploy services using containerized infrastructure  
+• Participate in system architecture discussions and design reviews  
+• Write unit tests and maintain code quality through automated testing frameworks  
+• Monitor application performance and implement improvements where necessary
+
+REQUIRED SKILLS
+
+Python, Go, or Java
+REST API Design
+PostgreSQL or MySQL
+Docker and Kubernetes
+AWS or GCP Cloud Platforms
+Microservices Architecture
+Git and CI/CD Pipelines
+
+QUALIFICATIONS
+
+Bachelor’s or Master’s degree in Computer Science or related field
+5+ years of experience in backend software development
+Strong understanding of scalable system design and distributed computing
+Experience working in Agile software development environments

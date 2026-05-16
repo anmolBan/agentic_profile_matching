@@ -1,0 +1,48 @@
+Siddharth Iyer
+Frontend Software Engineer
+Chennai, India
+siddharth.iyer.dev@gmail.com | +91-9786543210 | github.com/siddharthiyer
+
+SUMMARY
+Frontend software engineer with over 5 years of experience building high-performance user interfaces for modern web applications. Skilled in React, TypeScript, and modern frontend architectures. Experienced in optimizing web performance, designing reusable UI component libraries, and collaborating closely with backend engineers and designers. Strong advocate for clean code, accessibility, and responsive design. Passionate about creating intuitive user experiences that scale to large user bases and maintain high performance across devices.
+
+SKILLS
+JavaScript, TypeScript
+React, Next.js
+HTML5, CSS3, Tailwind
+Redux, Zustand
+REST APIs
+Git, CI/CD
+
+EXPERIENCE
+
+Frontend Engineer
+PixelForge Technologies
+2021 – Present
+
+• Developed large-scale React applications used by 80k+ monthly users  
+• Implemented modular UI component libraries improving development efficiency  
+• Optimized frontend performance reducing page load times by 40%  
+• Integrated REST APIs and built real-time dashboards  
+• Collaborated with UX teams to improve accessibility and usability
+
+Software Developer
+BrightWeb Solutions
+2019 – 2021
+
+• Built responsive UI components for enterprise dashboards  
+• Integrated analytics and reporting features  
+• Improved cross-browser compatibility and performance
+
+EDUCATION
+
+Bachelor of Technology in Information Technology
+Anna University
+2015 – 2019
+
+PROJECTS
+
+Analytics Dashboard Platform
+
+• Built interactive dashboards using React and Chart.js  
+• Implemented dynamic data visualization tools

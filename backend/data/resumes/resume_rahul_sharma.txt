@@ -1,0 +1,48 @@
+Rahul Sharma
+Data Engineer
+Pune, India
+rahul.sharma.data@gmail.com | +91-9834567120 | github.com/rahulsharma
+
+SUMMARY
+Data engineer with 6 years of experience building scalable data pipelines and analytics infrastructure for enterprise data platforms. Skilled in ETL pipeline development, distributed data processing, and cloud-based data warehouses. Experienced with Python, Apache Spark, and modern data engineering tools including Airflow and Kafka. Strong understanding of data modeling, data quality management, and real-time streaming systems. Passionate about building reliable data pipelines that power business intelligence and machine learning systems.
+
+SKILLS
+Python, SQL
+Apache Spark, Hadoop
+Airflow, Kafka
+Snowflake, BigQuery
+AWS, GCP
+Data Modeling, ETL
+
+EXPERIENCE
+
+Senior Data Engineer
+InsightData Analytics
+2022 – Present
+
+• Built scalable ETL pipelines processing 500GB+ data daily  
+• Developed Spark jobs improving batch processing speed by 45%  
+• Implemented Airflow workflows managing complex data pipelines  
+• Designed optimized data warehouse schemas for analytics teams  
+• Integrated real-time streaming pipelines using Kafka
+
+Data Engineer
+DataForge Solutions
+2019 – 2022
+
+• Built ingestion pipelines for multiple enterprise data sources  
+• Automated data validation and transformation pipelines  
+• Worked closely with data scientists to support machine learning workflows
+
+EDUCATION
+
+Bachelor of Engineering in Computer Science
+Pune Institute of Computer Technology
+2015 – 2019
+
+PROJECTS
+
+Real-Time Analytics Pipeline
+
+• Built Kafka-based streaming system for processing event data  
+• Implemented Spark streaming for real-time metrics generation

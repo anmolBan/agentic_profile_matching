@@ -1,0 +1,51 @@
+Arjun Mehta
+Senior Backend Engineer
+Bangalore, India
+arjun.mehta.dev@gmail.com | +91-9876543210 | github.com/arjunmehta
+
+SUMMARY
+Backend-focused software engineer with over 6 years of experience designing and building scalable distributed systems for high-traffic web applications. Experienced in Python, Go, and cloud infrastructure with a strong focus on reliability, observability, and performance optimization. Adept at designing RESTful APIs, event-driven microservices, and high-performance database architectures. Proven ability to work in cross-functional teams and deliver production-grade systems used by thousands of daily users. Passionate about clean architecture, automated testing, and DevOps culture. Regular contributor to internal developer tooling and platform improvements.
+
+SKILLS
+Python, Go, FastAPI, Django
+Docker, Kubernetes, Terraform
+PostgreSQL, Redis, MongoDB
+AWS (EC2, S3, RDS, Lambda)
+Git, GitHub Actions, CI/CD
+System Design, Microservices
+
+EXPERIENCE
+
+Senior Backend Engineer
+CloudEdge Technologies
+2022 – Present
+
+• Designed and implemented scalable REST APIs using FastAPI supporting 120k+ daily requests  
+• Led migration from monolithic architecture to microservices improving deployment speed by 40%  
+• Optimized PostgreSQL queries and indexing reducing average query latency by 60%  
+• Implemented Redis caching layer improving API response times significantly  
+• Built CI/CD pipelines using GitHub Actions and Docker reducing release cycles from days to hours  
+• Collaborated with frontend and DevOps teams to implement secure authentication and role management
+
+Backend Developer
+InnovaStack Labs
+2019 – 2022
+
+• Developed backend services in Django powering SaaS analytics dashboards  
+• Built asynchronous task processing pipelines using Celery and Redis  
+• Implemented logging and monitoring using Prometheus and Grafana  
+• Improved database schema design and normalized large datasets
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Indian Institute of Information Technology, Pune
+2015 – 2019
+
+PROJECTS
+
+Distributed Log Processing System
+
+• Built a scalable log ingestion system using Kafka and Python  
+• Processed millions of log entries daily for analytics pipelines  
+• Implemented real-time dashboards for monitoring infrastructure metrics

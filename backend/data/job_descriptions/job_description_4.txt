@@ -1,0 +1,33 @@
+DevOps Engineer
+CloudBridge Solutions
+Pune, India
+careers@cloudbridge.io | www.cloudbridge.io/jobs
+
+JOB SUMMARY
+CloudBridge Solutions is seeking a DevOps Engineer to manage infrastructure automation and deployment pipelines for our cloud-based services. The ideal candidate will have experience with container orchestration, infrastructure-as-code, and monitoring systems. This role involves working closely with development teams to improve software delivery pipelines and maintain reliable production systems.
+
+RESPONSIBILITIES
+
+• Design and maintain CI/CD pipelines for automated deployments  
+• Manage containerized infrastructure using Docker and Kubernetes  
+• Implement infrastructure-as-code using Terraform or similar tools  
+• Monitor system performance using observability platforms  
+• Troubleshoot production issues and implement preventive solutions  
+• Improve system reliability and scalability through automation  
+• Collaborate with development teams to optimize deployment workflows
+
+REQUIRED SKILLS
+
+Linux Systems Administration
+Docker and Kubernetes
+Terraform or CloudFormation
+AWS or Azure
+CI/CD Pipelines
+Monitoring Tools (Prometheus, Grafana)
+
+QUALIFICATIONS
+
+Bachelor’s degree in Computer Science or related field
+4+ years of experience in DevOps or infrastructure engineering
+Strong knowledge of cloud infrastructure and automation tools
+Experience managing production environments

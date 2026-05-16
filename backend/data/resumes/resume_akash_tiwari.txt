@@ -1,0 +1,45 @@
+Akash Tiwari
+AI Research Engineer
+Kanpur, India
+akash.tiwari.ai@gmail.com | +91-9870012345 | github.com/akashtiwari
+
+SUMMARY
+AI research engineer specializing in deep learning systems and large-scale machine learning research. Experienced in computer vision, model optimization, and large dataset training. Skilled in building research prototypes and deploying experimental AI systems.
+
+SKILLS
+Python
+PyTorch
+Deep Learning
+Computer Vision
+Large Scale Training
+AI Research
+
+EXPERIENCE
+
+AI Research Engineer
+VisionAI Research Lab
+2022 – Present
+
+• Developed deep learning models for image recognition systems  
+• Conducted experiments on model optimization techniques  
+• Published internal research reports on neural network architectures
+
+Machine Learning Engineer
+AICompute Systems
+2019 – 2022
+
+• Built computer vision pipelines for image classification  
+• Implemented model training infrastructure
+
+EDUCATION
+
+Master of Technology in Artificial Intelligence
+IIT Kanpur
+2017 – 2019
+
+PROJECTS
+
+Image Recognition System
+
+• Built deep learning model achieving high accuracy on benchmark datasets  
+• Implemented optimized training pipelines

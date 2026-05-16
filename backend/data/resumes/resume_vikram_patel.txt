@@ -1,0 +1,47 @@
+Vikram Patel
+Mobile Application Developer
+Ahmedabad, India
+vikram.patel.mobile@gmail.com | +91-9825012345 | github.com/vikrampatel
+
+SUMMARY
+Mobile application developer with 5 years of experience building high-quality Android and cross-platform mobile applications. Skilled in Kotlin, Flutter, and mobile UI/UX design. Experienced in integrating backend APIs, optimizing application performance, and deploying applications to production environments. Passionate about delivering seamless mobile experiences that scale to large user bases.
+
+SKILLS
+Kotlin, Dart
+Flutter, Android SDK
+REST APIs
+Firebase
+SQLite
+Git, CI/CD
+
+EXPERIENCE
+
+Mobile Developer
+AppNova Solutions
+2021 – Present
+
+• Developed cross-platform mobile apps using Flutter with 100k+ downloads  
+• Implemented secure authentication and push notification systems  
+• Optimized app performance reducing crash rates by 35%  
+• Integrated backend APIs and payment systems
+
+Android Developer
+SmartApps Technologies
+2019 – 2021
+
+• Built native Android applications using Kotlin  
+• Implemented offline-first mobile data synchronization  
+• Improved application performance and UI responsiveness
+
+EDUCATION
+
+Bachelor of Engineering in Computer Engineering
+Nirma University
+2015 – 2019
+
+PROJECTS
+
+Expense Tracker Mobile App
+
+• Built personal finance tracking mobile application  
+• Implemented cloud synchronization and data analytics features

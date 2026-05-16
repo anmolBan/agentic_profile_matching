@@ -1,0 +1,45 @@
+Pankaj Shukla
+Systems Engineer
+Lucknow, India
+pankaj.shukla.sys@gmail.com | +91-9801234567 | github.com/pankajshukla
+
+SUMMARY
+Systems engineer experienced in designing reliable enterprise IT systems and distributed computing infrastructure. Skilled in Linux administration, networking, and systems automation. Known for improving infrastructure reliability and operational efficiency.
+
+SKILLS
+Linux Administration
+Networking
+Bash, Python
+System Monitoring
+Virtualization
+Cloud Infrastructure
+
+EXPERIENCE
+
+Systems Engineer
+InfraCore Technologies
+2021 – Present
+
+• Managed enterprise Linux servers across production environments  
+• Automated infrastructure maintenance tasks using Python scripts  
+• Implemented system monitoring solutions improving uptime  
+• Designed network configurations for secure system communication
+
+IT Engineer
+SysTech Solutions
+2019 – 2021
+
+• Maintained internal infrastructure systems  
+• Implemented backup and disaster recovery systems
+
+EDUCATION
+
+Bachelor of Technology in Information Technology
+Dr. A.P.J. Abdul Kalam Technical University
+2015 – 2019
+
+PROJECTS
+
+Infrastructure Automation Toolkit
+
+• Built automated scripts for server provisioning and monitoring

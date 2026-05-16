@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langgraph
+openai
+python-dotenv
+chromadb
+sentence-transformers
+streamlit
+pandas
+numpy
+PyPDF2
+python-docx
+tiktoken

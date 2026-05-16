@@ -1,0 +1,34 @@
+Frontend Software Engineer
+BrightWeb Digital
+Mumbai, India
+hr@brightwebdigital.com | www.brightwebdigital.com
+
+JOB SUMMARY
+BrightWeb Digital is hiring a Frontend Software Engineer to develop high-performance user interfaces for our cloud-based enterprise applications. The candidate will work closely with UI/UX designers and backend engineers to build responsive, accessible, and scalable web applications. This role requires deep expertise in modern JavaScript frameworks and strong attention to user experience and performance optimization.
+
+RESPONSIBILITIES
+
+• Develop responsive web applications using modern frontend frameworks  
+• Build reusable UI components and maintain frontend libraries  
+• Integrate frontend systems with backend REST APIs  
+• Optimize application performance and accessibility  
+• Collaborate with design teams to implement pixel-perfect UI features  
+• Write maintainable, scalable, and testable frontend code  
+• Debug and resolve issues related to cross-browser compatibility
+
+REQUIRED SKILLS
+
+JavaScript, TypeScript
+React or Vue.js
+HTML5 and CSS3
+Frontend Build Tools
+REST API Integration
+Git Version Control
+Performance Optimization
+
+QUALIFICATIONS
+
+Bachelor’s degree in Computer Science or related field
+3+ years of experience in frontend web development
+Strong understanding of responsive design and accessibility
+Experience with modern frontend frameworks and state management tools
