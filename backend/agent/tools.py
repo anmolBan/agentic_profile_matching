@@ -82,7 +82,7 @@ def rank_candidates(candidates, requirements):
             "analysis": response.choices[0].message.content
         })
 
-    return response.choices[0].message.content
+    return ranked
 
 
 def compare_candidates(candidate_list):
