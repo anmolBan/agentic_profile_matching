@@ -1,17 +1,10 @@
-from agent.tools import (
-    extract_requirements,
-    rank_candidates,
-    compare_candidates
-)
-
+from agent.tools import compare_candidates, extract_requirements, rank_candidates
 from rag.retrieval import retrieve_candidates
 
 
 def parse_job_description_node(state):
 
-    requirements = extract_requirements(
-        state["job_description"]
-    )
+    requirements = extract_requirements(state["job_description"])
 
     state["extracted_requirements"] = requirements
 
@@ -20,10 +13,7 @@ def parse_job_description_node(state):
 
 def retrieve_candidates_node(state):
 
-    candidates = retrieve_candidates(
-        state["job_description"],
-        top_k=10
-    )
+    candidates = retrieve_candidates(state["job_description"], top_k=10)
 
     state["retrieved_candidates"] = candidates
 
@@ -32,10 +22,7 @@ def retrieve_candidates_node(state):
 
 def rank_candidates_node(state):
 
-    ranked = rank_candidates(
-        state["retrieved_candidates"],
-        state["extracted_requirements"]
-    )
+    ranked = rank_candidates(state["retrieved_candidates"], state["extracted_requirements"])
 
     state["ranked_candidates"] = ranked
 
@@ -44,9 +31,7 @@ def rank_candidates_node(state):
 
 def generate_report_node(state):
 
-    report = compare_candidates(
-        state["ranked_candidates"]
-    )
+    report = compare_candidates(state["ranked_candidates"])
 
     state["final_report"] = report
 

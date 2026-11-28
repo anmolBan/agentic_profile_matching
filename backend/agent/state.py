@@ -1,11 +1,12 @@
-from typing import TypedDict, List, Dict, Any
+from typing import Any, TypedDict
+
 
 class AgentState(TypedDict):
-    conversation_history: List[str]
+    conversation_history: list[str]
     job_description: str
-    extracted_requirements: Dict[str, Any]
-    retrieved_candidates: List[Dict]
-    ranked_candidates: List[Dict]
+    extracted_requirements: dict[str, Any]
+    retrieved_candidates: list[dict]
+    ranked_candidates: list[dict]
     comparison_report: str
     feedback: str
     final_report: str

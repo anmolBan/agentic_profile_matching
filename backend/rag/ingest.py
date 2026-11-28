@@ -1,7 +1,8 @@
 import os
+
+from parser.resume_parser import parse_resume
 from rag.embedder import generate_embedding
 from rag.vector_store import collection
-from parser.resume_parser import parse_resume
 
 RESUME_DIR = "data/resumes"
 
@@ -20,7 +21,7 @@ def ingest_resumes():
                 documents=[text],
                 embeddings=[embedding],
                 ids=[str(idx)],
-                metadatas=[{"filename": file}]
+                metadatas=[{"filename": file}],
             )
 
             print(f"Ingested {file}")

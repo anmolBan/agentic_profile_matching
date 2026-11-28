@@ -1,22 +1,14 @@
-import streamlit as st
 import requests
+import streamlit as st
 
 API_URL = "http://127.0.0.1:8000/match"
 
 st.title("AI Resume Matching Agent")
 
-jd = st.text_area(
-    "Paste Job Description"
-)
+jd = st.text_area("Paste Job Description")
 
 if st.button("Find Candidates"):
-
-    response = requests.post(
-        API_URL,
-        json={
-            "job_description": jd
-        }
-    )
+    response = requests.post(API_URL, json={"job_description": jd})
 
     result = response.json()
 

@@ -1,3 +1,5 @@
+import re
+
 from openai import OpenAI
 
 client = OpenAI()
@@ -8,7 +10,6 @@ def deep_screening(top_candidates):
     final_scores = []
 
     for candidate in top_candidates:
-
         prompt = f"""
         Perform deep technical screening.
 
@@ -24,26 +25,16 @@ def deep_screening(top_candidates):
         """
 
         response = client.chat.completions.create(
-            model="gpt-4o-mini",
-            messages=[
-                {
-                    "role": "user",
-                    "content": prompt
-                }
-            ]
+            model="gpt-4o-mini", messages=[{"role": "user", "content": prompt}]
         )
 
-        final_scores.append(
-            response.choices[0].message.content
-        )
+        final_scores.append(response.choices[0].message.content)
 
     return final_scores
 
-import re
-
 
 def extract_score(text):
-    match = re.search(r'(\d+)', text)
+    match = re.search(r"(\d+)", text)
 
     if match:
         return int(match.group(1))
