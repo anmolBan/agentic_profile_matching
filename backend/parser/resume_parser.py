@@ -1,6 +1,7 @@
 import os
-from parser.pdf_parser import parse_pdf
+
 from parser.docx_parser import parse_docx
+from parser.pdf_parser import parse_pdf
 
 
 def parse_resume(file_path):
@@ -11,9 +12,9 @@ def parse_resume(file_path):
 
     elif ext == ".docx":
         return parse_docx(file_path)
-    
+
     elif ext == ".txt":
-        with open(file_path, "r", encoding="utf-8") as f:
+        with open(file_path, encoding="utf-8") as f:
             return f.read()
 
     else:

@@ -1,8 +1,8 @@
 import json
-from openai import OpenAI
-from rag.retrieval import retrieve_candidates
 
 from dotenv import load_dotenv
+from openai import OpenAI
+
 load_dotenv()
 
 client = OpenAI()
@@ -26,23 +26,15 @@ def extract_requirements(jd: str):
     """
 
     response = client.chat.completions.create(
-        model="gpt-4o-mini",
-        messages=[
-            {
-                "role": "user",
-                "content": prompt
-            }
-        ]
+        model="gpt-4o-mini", messages=[{"role": "user", "content": prompt}]
     )
 
     content = response.choices[0].message.content
 
     try:
         return json.loads(content)
-    except:
-        return {
-            "raw": content
-        }
+    except (json.JSONDecodeError, TypeError):
+        return {"raw": content}
 
 
 def rank_candidates(candidates, requirements):
@@ -50,7 +42,6 @@ def rank_candidates(candidates, requirements):
     ranked = []
 
     for candidate in candidates:
-
         prompt = f"""
         Evaluate the resume against the job requirements.
 
@@ -58,7 +49,7 @@ def rank_candidates(candidates, requirements):
         {requirements}
 
         Resume:
-        {candidate['resume']}
+        {candidate["resume"]}
 
         Return:
         - Match Score out of 100
@@ -68,28 +59,17 @@ def rank_candidates(candidates, requirements):
         """
 
         response = client.chat.completions.create(
-            model="gpt-4o-mini",
-            messages=[
-                {
-                    "role": "user",
-                    "content": prompt
-                }
-            ]
+            model="gpt-4o-mini", messages=[{"role": "user", "content": prompt}]
         )
 
-        ranked.append({
-            "candidate": candidate,
-            "analysis": response.choices[0].message.content
-        })
+        ranked.append({"candidate": candidate, "analysis": response.choices[0].message.content})
 
     return ranked
 
 
 def compare_candidates(candidate_list):
 
-    combined = "\n\n".join([
-        c["analysis"] for c in candidate_list
-    ])
+    combined = "\n\n".join([c["analysis"] for c in candidate_list])
 
     prompt = f"""
     Compare these candidates side by side.
@@ -106,13 +86,7 @@ def compare_candidates(candidate_list):
     """
 
     response = client.chat.completions.create(
-        model="gpt-4o-mini",
-        messages=[
-            {
-                "role": "user",
-                "content": prompt
-            }
-        ]
+        model="gpt-4o-mini", messages=[{"role": "user", "content": prompt}]
     )
 
     return response.choices[0].message.content

@@ -1,0 +1,16 @@
+[project]
+name = "agentic-profile-matching"
+version = "0.1.0"
+description = "LangGraph agent that parses resumes and ranks candidates for a job description with RAG."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["backend/vector_store"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["agent", "parser", "rag", "utils"]

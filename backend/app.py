@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
+
 from agent.graph import app as graph_app
 
 app = FastAPI()
@@ -20,7 +21,7 @@ def match_candidates(request: JobRequest):
         "ranked_candidates": [],
         "comparison_report": "",
         "feedback": "",
-        "final_report": ""
+        "final_report": "",
     }
 
     result = graph_app.invoke(state)
@@ -36,11 +37,7 @@ class FeedbackRequest(BaseModel):
 @app.post("/refine")
 def refine_candidates(request: FeedbackRequest):
 
-    refined_jd = (
-        request.job_description +
-        "\nAdditional Criteria:\n" +
-        request.additional_criteria
-    )
+    refined_jd = request.job_description + "\nAdditional Criteria:\n" + request.additional_criteria
 
     state = {
         "conversation_history": [],
@@ -50,7 +47,7 @@ def refine_candidates(request: FeedbackRequest):
         "ranked_candidates": [],
         "comparison_report": "",
         "feedback": request.additional_criteria,
-        "final_report": ""
+        "final_report": "",
     }
 
     result = graph_app.invoke(state)
